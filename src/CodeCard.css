@@ -1,0 +1,47 @@
+.card {
+  width: 520px;
+  background-color: #0b1120;
+  border-radius: 10px;
+  padding: 20px;
+  color: #fff;
+  font-family: "Fira Code", monospace;
+  box-shadow: 0 0 15px rgba(0,0,0,0.4);
+  margin: 0 auto;
+  border: 2px solid purple;
+}
+
+.tools {
+  display: flex;
+  align-items: center;
+  padding: 12px 12px 0 12px;
+}
+
+.circle {
+  padding: 0 4px;
+}
+
+.box {
+  width: 12px;
+  height: 12px;
+  display: block;
+  border-radius: 50%;
+}
+
+.red { background-color: #ff605c; }
+.yellow { background-color: #ffbd44; }
+.green { background-color: #00ca4e; }
+
+.code {
+  padding: 20px;
+  font-size: 14px;
+  white-space: pre-wrap;
+  line-height: 1.6;
+}
+
+/* Syntax Highlighting */
+.keyword { color: #ff7b72; }
+.var { color: #79c0ff; }
+.prop { color: #d2a8ff; }
+.string { color: #a5d6ff; }
+.bool { color: #7ee787; }
+.number { color: #ffa657; }
